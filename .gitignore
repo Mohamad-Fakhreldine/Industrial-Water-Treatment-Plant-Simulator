@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE settings
+.vscode/
+
+# OS files
+.DS_Store
